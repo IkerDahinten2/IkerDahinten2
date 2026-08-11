@@ -1,0 +1,196 @@
+<svg viewBox="0 0 1100 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e2e"/>
+      <stop offset="55%" stop-color="#171a4d"/>
+      <stop offset="100%" stop-color="#2b1758"/>
+    </linearGradient>
+
+    <radialGradient id="kbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6d5cff" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#818cf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="starFill2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#5b8def"/>
+    </linearGradient>
+
+    <linearGradient id="pillFill2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#171a4d"/>
+      <stop offset="100%" stop-color="#2b1758"/>
+    </linearGradient>
+
+    <linearGradient id="kbBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e2350"/>
+      <stop offset="100%" stop-color="#33206e"/>
+    </linearGradient>
+
+    <linearGradient id="kbBodyTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2b2f6b"/>
+      <stop offset="100%" stop-color="#3d2680"/>
+    </linearGradient>
+
+    <pattern id="grid2" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#8b7cf6" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <filter id="softBlur2" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+
+    <filter id="keyGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- background card -->
+  <rect x="4" y="4" width="1092" height="392" rx="26" fill="url(#bg2)" stroke="#4b3f8a" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1092" height="392" rx="26" fill="url(#grid2)"/>
+
+  <!-- sparkle stars scattered, twinkling -->
+  <g fill="url(#starFill2)">
+    <path d="M 940 55 L 946 70 L 961 76 L 946 82 L 940 97 L 934 82 L 919 76 L 934 70 Z">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 1015 140 L 1019 150 L 1029 154 L 1019 158 L 1015 168 L 1011 158 L 1001 154 L 1011 150 Z">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 855 30 L 858 38 L 866 41 L 858 44 L 855 52 L 852 44 L 844 41 L 852 38 Z">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 60 L 63 68 L 71 71 L 63 74 L 60 82 L 57 74 L 49 71 L 57 68 Z">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 1005 260 L 1009 270 L 1019 274 L 1009 278 L 1005 288 L 1001 278 L 991 274 L 1001 270 Z">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 500 40 L 503 48 L 511 51 L 503 54 L 500 62 L 497 54 L 489 51 L 497 48 Z">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- constellation lines: thin straight dashed lines, subtle slow-moving dash animation -->
+  <g stroke-linecap="round">
+    <line x1="180" y1="60" x2="900" y2="320" stroke="#818cf8" stroke-width="1" stroke-opacity="0.22" stroke-dasharray="4 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-200" dur="26s" repeatCount="indefinite"/>
+    </line>
+    <line x1="480" y1="25" x2="1050" y2="280" stroke="#a78bfa" stroke-width="1" stroke-opacity="0.2" stroke-dasharray="4 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-200" dur="30s" repeatCount="indefinite"/>
+    </line>
+    <line x1="430" y1="15" x2="120" y2="270" stroke="#60a5fa" stroke-width="1" stroke-opacity="0.2" stroke-dasharray="4 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-200" dur="24s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <!-- orbit ring hinting rotation around the keyboard, actually rotating -->
+  <ellipse cx="905" cy="190" rx="130" ry="48" fill="none" stroke="#8b7cf6" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="2 5">
+    <animateTransform attributeName="transform" type="rotate" from="-18 905 190" to="342 905 190" dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- glow behind the keyboard -->
+  <circle cx="905" cy="190" r="95" fill="url(#kbGlow)" filter="url(#softBlur2)">
+    <animate attributeName="r" values="90;100;90" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- signature element: floating, animated keyboard -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="5s" repeatCount="indefinite"/>
+
+    <!-- keyboard body (slight 3D: base + raised top plate) -->
+    <rect x="778" y="150" width="254" height="92" rx="14" fill="#12123a" stroke="#4b3f8a" stroke-width="1.5"/>
+    <rect x="784" y="144" width="242" height="84" rx="12" fill="url(#kbBodyTop)" stroke="#6d5cff" stroke-width="1.5"/>
+
+    <!-- key rows -->
+    <g>
+      <!-- row 1 -->
+      <rect x="794" y="154" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="820" y="154" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="846" y="154" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="872" y="154" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="898" y="154" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="924" y="154" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="950" y="154" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="976" y="154" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="1002" y="154" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+
+      <!-- row 2 -->
+      <rect x="798" y="174" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="824" y="174" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="850" y="174" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="876" y="174" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="902" y="174" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="928" y="174" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="954" y="174" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="980" y="174" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="1006" y="174" width="16" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+
+      <!-- row 3 -->
+      <rect x="802" y="194" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="828" y="194" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="854" y="194" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="880" y="194" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="906" y="194" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="932" y="194" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="958" y="194" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+      <rect x="984" y="194" width="22" height="14" rx="3" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+
+      <!-- space bar -->
+      <rect x="852" y="214" width="160" height="12" rx="4" fill="#3730a3" stroke="#8b7cf6" stroke-width="0.6"/>
+    </g>
+
+    <!-- "typing" highlight keys: light up + press down in sequence -->
+    <g filter="url(#keyGlow)">
+      <rect x="820" y="154" width="22" height="14" rx="3" fill="#6d5cff">
+        <animate attributeName="opacity" values="0;0;1;0.3;0;0" keyTimes="0;0.02;0.08;0.14;0.2;1" dur="3s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,0;0,1.5;0,0;0,0;0,0" keyTimes="0;0.02;0.08;0.14;0.2;1" dur="3s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+      <rect x="902" y="174" width="22" height="14" rx="3" fill="#3b82f6">
+        <animate attributeName="opacity" values="0;0;0;1;0.3;0;0" keyTimes="0;0.16;0.18;0.24;0.3;0.36;1" dur="3s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,0;0,0;0,1.5;0,0;0,0;0,0" keyTimes="0;0.16;0.18;0.24;0.3;0.36;1" dur="3s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+      <rect x="958" y="194" width="22" height="14" rx="3" fill="#5b8def">
+        <animate attributeName="opacity" values="0;0;0;0;1;0.3;0;0" keyTimes="0;0.32;0.34;0.36;0.42;0.48;0.54;1" dur="3s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,0;0,0;0,0;0,1.5;0,0;0,0;0,0" keyTimes="0;0.32;0.34;0.36;0.42;0.48;0.54;1" dur="3s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+      <rect x="976" y="154" width="22" height="14" rx="3" fill="#6d5cff">
+        <animate attributeName="opacity" values="0;0;0;0;0;1;0.3;0;0" keyTimes="0;0.5;0.52;0.54;0.56;0.62;0.68;0.74;1" dur="3s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,0;0,0;0,0;0,0;0,1.5;0,0;0,0;0,0" keyTimes="0;0.5;0.52;0.54;0.56;0.62;0.68;0.74;1" dur="3s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+      <rect x="852" y="214" width="160" height="12" rx="4" fill="#818cf8">
+        <animate attributeName="opacity" values="0;0;0;0;0;0;1;0.3;0" keyTimes="0;0.7;0.72;0.74;0.76;0.78;0.84;0.9;1" dur="3s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,0;0,0;0,0;0,0;0,0;0,1.2;0,0;0,0" keyTimes="0;0.7;0.72;0.74;0.76;0.78;0.84;0.9;1" dur="3s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+    </g>
+
+    <!-- blinking text cursor above the keyboard -->
+    <rect x="900" y="108" width="6" height="24" rx="2" fill="#6d5cff">
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <circle cx="998" cy="140" r="5" fill="#60a5fa"/>
+  <circle cx="820" cy="270" r="5" fill="#a78bfa"/>
+  <circle cx="965" cy="270" r="4" fill="#38bdf8"/>
+
+  <!-- handle -->
+  <text x="66" y="90" font-family="'Courier New', monospace" font-weight="700" font-size="19" fill="#60a5fa" letter-spacing="1">IkerDahinten2@github</text>
+
+  <!-- name, pixel-style blocky font -->
+  <text x="63" y="168" font-family="'Courier New', monospace" font-weight="700" font-size="58" fill="#eef2ff" letter-spacing="1">Iker Mauricio</text>
+  <text x="63" y="222" font-family="'Courier New', monospace" font-weight="700" font-size="58" fill="#eef2ff" letter-spacing="1">Dahinten Galan</text>
+
+  <!-- subtitle removed -->
+
+  <!-- pill: stack -->
+  <rect x="66" y="284" width="330" height="46" rx="14" fill="url(#pillFill2)" stroke="#4b3f8a" stroke-width="1"/>
+  <text x="90" y="314" font-family="'Courier New', monospace" font-weight="700" font-size="20" fill="#c7d2fe">HTML + CSS + JS + Java</text>
+
+  <!-- tagline -->
+  <text x="63" y="358" font-family="'Trebuchet MS', Verdana, sans-serif" font-size="17" fill="#5f6aa8">Guatemala | Estudiante | Progreso constante</text>
+</svg>
