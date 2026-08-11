@@ -7,11 +7,9 @@
 </div>
 
 <div align="center">
-
-[![Visitas](https://komarev.com/ghpvc/?username=IkerDahinten2&style=for-the-badge&color=0077B6&label=VISITAS)](https://github.com/IkerDahinten2)
-[![GitHub](https://img.shields.io/badge/GitHub-IkerDahinten2-1B1F3B?style=for-the-badge&logo=github&logoColor=FFF3E4)](https://github.com/IkerDahinten2)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0077B6?style=for-the-badge&logo=linkedin&logoColor=FFF3E4)](https://www.linkedin.com/in/mauricio-dahinten-2b3a351b3/)
-
+  <a href="https://github.com/IkerDahinten2"><img src="https://komarev.com/ghpvc/?username=IkerDahinten2&style=for-the-badge&color=0077B6&label=VISITAS" alt="Visitas" /></a>
+  <a href="https://github.com/IkerDahinten2"><img src="https://img.shields.io/badge/GitHub-IkerDahinten2-1B1F3B?style=for-the-badge&logo=github&logoColor=FFF3E4" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/mauricio-dahinten-2b3a351b3/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0077B6?style=for-the-badge&logo=linkedin&logoColor=FFF3E4" alt="LinkedIn" /></a>
 </div>
 
 <br />
