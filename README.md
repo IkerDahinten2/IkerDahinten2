@@ -15,49 +15,57 @@
 <br />
 
 
-## **Sobre mi**
- 
-**Desarrollador Junior en formación** — Guatemala, Guatemala | Disponible para prácticas
- 
+<h2 align="center">Sobre mi</h2>
+
+<p align="center">
+<strong>Desarrollador Junior en formación</strong> — Guatemala, Guatemala | Disponible para prácticas
+</p>
+
+<p align="center">
 Estudiante de Desarrollo de Software, apasionado por el diseño de interfaces funcionales y la gestión de sistemas. Me formo en el desarrollo integral de Frontend, Backend y bases de datos, con especial interés en la arquitectura de sistemas y la lógica de programación.
- 
-> Con muchas ganas de integrarme a un equipo tecnológico, aportar valor desde el primer día y consolidar mi perfil profesional en proyectos retadores.
- 
+</p>
+
+<blockquote align="center">
+Con muchas ganas de integrarme a un equipo tecnológico, aportar valor desde el primer día y consolidar mi perfil profesional en proyectos retadores.
+</blockquote>
+
 <br />
 
-## **Que hago**
- 
+<h2 align="center">Que hago</h2>
+
 <table>
   <tr>
     <td width="50%">
-      <h3>Frontend</h3>
-      <p>Diseño interfaces eficientes y atractivas, enfocadas en ofrecer una navegación fluida y centrada en el usuario.</p>
+      <h3 align="center">Frontend</h3>
+      <p align="center">Diseño interfaces eficientes y atractivas, enfocadas en ofrecer una navegación fluida y centrada en el usuario.</p>
     </td>
     <td width="50%">
-      <h3>Proyectos y soluciones</h3>
-      <p>Transformo conceptos teóricos en aplicaciones prácticas que unen la creatividad con la resolución de problemas reales.</p>
+      <h3 align="center">Proyectos y soluciones</h3>
+      <p align="center">Transformo conceptos teóricos en aplicaciones prácticas que unen la creatividad con la resolución de problemas reales.</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>Trabajo técnico</h3>
-      <p>Estructuro bases sólidas mediante buenas prácticas, lógica limpia y mantenimiento riguroso de los sistemas.</p>
+      <h3 align="center">Trabajo técnico</h3>
+      <p align="center">Estructuro bases sólidas mediante buenas prácticas, lógica limpia y mantenimiento riguroso de los sistemas.</p>
     </td>
     <td width="50%">
-      <h3>Aprendizaje continuo</h3>
-      <p>Evoluciono constantemente, asumiendo cada desafío como un motor para potenciar mis capacidades técnicas.</p>
+      <h3 align="center">Aprendizaje continuo</h3>
+      <p align="center">Evoluciono constantemente, asumiendo cada desafío como un motor para potenciar mis capacidades técnicas.</p>
     </td>
   </tr>
 </table>
 <br />
 
-## **Habilidades tecnicas**
- 
+<h2 align="center">Habilidades tecnicas</h2>
+
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql,mongodb,git,github,vscode,docker&perline=9&theme=dark" alt="Stack Tecnológico" />
 </div>
 
 <br />
+
+<p align="center">
 
 ```yaml
 frontend:  HTML, CSS, JavaScript
@@ -66,11 +74,13 @@ databases: MySQL, MongoDB
 tools:     Git, GitHub, VS Code, Docker
 ```
 
+</p>
+
 <br />
 
 
-## **Mis metodos de solución**
- 
+<h2 align="center">Mis metodos de solución</h2>
+
 ```mermaid
 flowchart LR
   A["Frontend<br/>HTML, CSS, JavaScript"] --> B["Backend<br/>Java"]
@@ -87,8 +97,8 @@ flowchart LR
  
 <br />
 
-## **Estadisticas de GitHub**
- 
+<h2 align="center">Estadisticas de GitHub</h2>
+
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IkerDahinten2&theme=transparent&bg_color=1B1F3B&text_color=FFFFFF" alt="Detalles del perfil" width="98%" />
 </div>
@@ -108,21 +118,28 @@ flowchart LR
 
 <br />
 
-## 📈 **Cómo trabajo**
- 
+<h2 align="center">Cómo trabajo</h2>
+
+<p align="center">
+
 ```txt
 Planificación -> diseño -> arquitectura -> implementación -> pruebas -> despliegue
 ```
 
-## **Aprendiendo ahora**
- 
--  Node.JS
--  Python
+</p>
+
+<h2 align="center">Aprendiendo ahora</h2>
+
+<p align="center">
+
+Node.JS · Python
+
+</p>
 
 <br />
 
-## **Contacto**
- 
+<h2 align="center">Contacto</h2>
+
 <div align="center">
   <a href="https://www.linkedin.com/in/mauricio-dahinten-2b3a351b3/">
     <img src="https://img.shields.io/badge/LinkedIn-Perfil-0077B6?style=for-the-badge&logo=linkedin&logoColor=FFF3E4" alt="LinkedIn" />
