@@ -1,8 +1,17 @@
 <div align="center">
-  <img src="assets/banner-keyboard.svg" alt="{{NOMBRE_COMPLETO}} - {{ROL_OBJETIVO}}" width="100%" />
+  <img src="assets/banner-keyboard.svg" alt="Banner" width="100%" />
 </div>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Poppins&weight=600&size=22&duration=2400&pause=900&color=D4AF37&center=true&vCenter=true&width=920&lines=Desarrollador+Junior;Futuro+especialista+en+Análisis+de+Datos+y+Consultas+SQL;Construyendo+mi+camino+en+la+tecnología" alt="Typing SVG" />
+  
+<div align="center">
+
+[![Visitas](https://komarev.com/ghpvc/?username=IkerDahinten2&style=for-the-badge&color=0077B6&label=VISITAS)](https://github.com/IkerDahinten2)
+[![GitHub](https://img.shields.io/badge/GitHub-IkerDahinten2-1B1F3B?style=for-the-badge&logo=github&logoColor=FFF3E4)](https://github.com/IkerDahinten2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0077B6?style=for-the-badge&logo=linkedin&logoColor=FFF3E4)](https://www.linkedin.com/in/mauricio-dahinten-2b3a351b3/)
+
+</div>
 
 <br />
 
